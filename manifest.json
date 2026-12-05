@@ -2,7 +2,7 @@
    "action": {
       "default_title": "起動"
    },
-   "author": "k-tech",
+   "author": "K-Tech Lab",
    "background": {
       "service_worker": "background.js"
    },
@@ -16,5 +16,5 @@
    "name": "TableSnap Pro",
    "permissions": [ "activeTab", "scripting", "clipboardWrite" ],
    "update_url": "https://clients2.google.com/service/update2/crx",
-   "version": "2.0.7"
+   "version": "2.0.8"
 }

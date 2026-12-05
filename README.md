@@ -5,8 +5,8 @@
 Copy web tables as **Excel (CSV)** or **Markdown**. Four selection modes. All processing stays on your device.
 
 **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/tablesnap-pro/lhkdcojfnpencjimnbkhbigkjbnpdjdg)  
-**What's new:** [App updates](https://k-tech-lab.vercel.app/updates/)  
-**LP:** [tablesnap-pro-lp.vercel.app](https://tablesnap-pro-lp.vercel.app/)
+**What's new:** [App updates](https://k-techlab.com/updates/)  
+**LP:** [k-techlab.com/tablesnap-pro](https://k-techlab.com/tablesnap-pro/)
 
 ![TableSnap Pro Infographic](./image_1.png)
 
@@ -332,15 +332,15 @@ Bạn có thể cài đặt phiên bản chính thức từ Chrome Web Store:
 
 Deutsch, Français, Español, 中文, 한국어, and the other sections above: the current workflow matches [English](#english) — open the panel, choose **Excel (CSV)** or **Markdown**, pick table / rows / columns / range, select on the page, then paste.
 
-What's new is always on [App updates](https://k-tech-lab.vercel.app/updates/). That page does not need a README edit for each release.
+What's new is always on [App updates](https://k-techlab.com/updates/). That page does not need a README edit for each release.
 
 ## 🔗 Links
 
 * **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/tablesnap-pro/lhkdcojfnpencjimnbkhbigkjbnpdjdg)
-* **What's new:** [k-tech-lab.vercel.app/updates](https://k-tech-lab.vercel.app/updates/)
-* **LP:** [tablesnap-pro-lp.vercel.app](https://tablesnap-pro-lp.vercel.app/)
+* **What's new:** [k-techlab.com/updates](https://k-techlab.com/updates/)
+* **LP:** [k-techlab.com/tablesnap-pro](https://k-techlab.com/tablesnap-pro/)
 * **Releases:** [github.com/crossbeat461-a11y/tablesnap-pro/releases](https://github.com/crossbeat461-a11y/tablesnap-pro/releases)
-* **Studio:** [k-tech-lab.vercel.app](https://k-tech-lab.vercel.app/)
+* **K-Tech Lab:** [k-techlab.com](https://k-techlab.com/)
 * **Support:** [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
 
 ## Disclaimer / 免責（無保証）
@@ -350,4 +350,4 @@ This software is provided **as is**, without warranty of any kind. The developer
 本ソフトウェアは **現状有姿（無保証）** で提供します。あらゆる環境での動作を保証しません。利用は自己責任です。ライセンスは MIT です。
 
 ---
-© K-Tech Studio. Licensed under the MIT License.
+© K-Tech Lab. Licensed under the MIT License.
