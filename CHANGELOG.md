@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.8 (V2.0.8) — 2026-12-06
+
+- Author and public links: **K-Tech Lab**, `https://k-techlab.com/` (README; manifest `author`). No change to copy logic.
+
 ## 2.0.7 (V2.0.7) — 2026-08-20
 
 - Restore in-cell line breaks when copying tables (nested blocks, quoted TSV, HTML `<br>`).

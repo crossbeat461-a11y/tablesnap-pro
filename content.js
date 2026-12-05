@@ -1,4 +1,4 @@
-/* content.js Ver 2.0.7 - International Edition */
+/* content.js Ver 2.0.8 - International Edition */
 (function() {
     if (window.isTableSelectorRunning) return;
     window.isTableSelectorRunning = true;
@@ -340,7 +340,7 @@
     panel.innerHTML = `
         <div class="title">
             <div class="title-main">TableSnap Pro</div>
-            <span class="title-version">V2.0.7</span>
+            <span class="title-version">V2.0.8</span>
         </div>
         <div class="format-row">
             <span class="format-label">${getMsg("format_label") || "Output format"}</span>
