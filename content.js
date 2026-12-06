@@ -353,7 +353,7 @@
         <button class="btn btn-row" data-mode="row">② ${getMsg("mode_row") || 'Rows'}</button>
         <button class="btn btn-col" data-mode="col">③ ${getMsg("mode_col") || 'Columns'}</button>
         <button class="btn btn-range" data-mode="range">④ ${getMsg("mode_range") || 'Range'}</button>
-        <a class="support-link" href="https://buymeacoffee.com/k_tech_studio" target="_blank" rel="noopener noreferrer">${getMsg("support_bmc") || "Buy Me a Coffee"}</a>
+        <a class="support-link" href="https://buymeacoffee.com/k_tech_lab" target="_blank" rel="noopener noreferrer">${getMsg("support_bmc") || "Buy Me a Coffee"}</a>
         <button class="btn btn-close">${getMsg("btn_cancel") || 'Cancel'}</button>
     `;
     shadow.appendChild(panel);
