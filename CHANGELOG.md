@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.9 (V2.0.9) — 2026-12-06
+
+- Buy Me a Coffee support URL → `k_tech_lab`. No change to copy logic.
+
 ## 2.0.8 (V2.0.8) — 2026-12-06
 
 - Author and public links: **K-Tech Lab**, `https://k-techlab.com/` (README; manifest `author`). No change to copy logic.
