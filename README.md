@@ -1,6 +1,6 @@
 # TableSnap Pro
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
 Copy web tables as **Excel (CSV)** or **Markdown**. Four selection modes. All processing stays on your device.
 
@@ -341,7 +341,7 @@ What's new is always on [App updates](https://k-techlab.com/updates/). That page
 * **LP:** [k-techlab.com/tablesnap-pro](https://k-techlab.com/tablesnap-pro/)
 * **Releases:** [github.com/crossbeat461-a11y/tablesnap-pro/releases](https://github.com/crossbeat461-a11y/tablesnap-pro/releases)
 * **K-Tech Lab:** [k-techlab.com](https://k-techlab.com/)
-* **Support:** [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+* **Support:** [Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 ## Disclaimer / 免責（無保証）
 
